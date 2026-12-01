@@ -83,7 +83,7 @@
     "description": "Only disables block damage from the ender crystal. Nothing else\n<br> \n<br> \n<b>Install:</b>\n<br> Upload it to the plugins folder and restart the server. Done",
     "version": "1.0",
     "author": "V0rHaM",
-    "downloads": 84,
+    "downloads": 85,
     "spigotUrl": "https://www.spigotmc.org/resources/116888/",
     "iconUrl": "https://static.spigotmc.org/styles/spigot/xenresource/resource_icon.png"
   },
